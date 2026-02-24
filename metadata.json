@@ -1,0 +1,5 @@
+{
+  "name": "Examify",
+  "description": "A lightweight browser integrity monitor that generates credibility reports based on user digital behavior during assessments.",
+  "requestFramePermissions": []
+}
